@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+    <name>Suplex</name>
+    <author>Sk</author>
+    <packageId>sk.suplex</packageId>
+    <supportedVersions>
+        <li>1.7</li>
+    </supportedVersions>
+    <description>Order a drafted or undrafted pawn to suplex a hostile humanoid with lower Melee skill. The attacker lifts the enemy overhead and slams them backward, cracking the ground and delivering a zero-damage stun. Landing several throws in quick succession can give the attacker temporary back pain. Use Mod Settings to adjust the stun duration and how often enemy raiders suplex.</description>
+    <modVersion>1.0.0</modVersion>
+    <url>https://steamcommunity.com/sharedfiles/filedetails/?id=3854115915</url>
+    <modDependencies>
+        <li>
+            <packageId>brrainz.harmony</packageId>
+            <displayName>Harmony</displayName>
+            <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+            <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+        </li>
+    </modDependencies>
+</ModMetaData>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+    <Suplex.LoadingLabel>Suplex Loading</Suplex.LoadingLabel>
+    <Suplex.SettingsTitle>Suplex</Suplex.SettingsTitle>
+    <Suplex.StunDuration>Stun duration ({0} at normal speed)</Suplex.StunDuration>
+    <Suplex.RaiderEnabled>Allow enemy raiders to suplex</Suplex.RaiderEnabled>
+    <Suplex.RaiderChance>Raider suplex chance per eligible melee swing ({0})</Suplex.RaiderChance>
+    <Suplex.Order>Suplex {0}</Suplex.Order>
+    <Suplex.NeedHigherMelee>requires a higher Melee level than the target</Suplex.NeedHigherMelee>
+    <Suplex.TargetRecovering>target is recovering from a suplex</Suplex.TargetRecovering>
+    <Suplex.Busy>a pawn is already in a suplex</Suplex.Busy>
+    <Suplex.CannotFight>cannot use melee attacks</Suplex.CannotFight>
+    <Suplex.NoLandingSpace>needs clear landing space behind the attacker</Suplex.NoLandingSpace>
+    <Suplex.Unavailable>requires two standing, hostile pawns</Suplex.Unavailable>
+    <Suplex.Interrupted>{0}'s suplex was interrupted.</Suplex.Interrupted>
+</LanguageData>

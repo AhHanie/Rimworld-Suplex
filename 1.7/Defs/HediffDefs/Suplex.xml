@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+    <HediffDef>
+        <defName>Suplex_BackPain</defName>
+        <label>suplex back pain</label>
+        <description>Back pain from landing several suplexes in quick succession. It slows movement and work until it wears off.</description>
+        <hediffClass>HediffWithComps</hediffClass>
+        <isBad>true</isBad>
+        <stages>
+            <li>
+                <painOffset>0.05</painOffset>
+                <statFactors>
+                    <MoveSpeed>0.80</MoveSpeed>
+                    <WorkSpeedGlobal>0.80</WorkSpeedGlobal>
+                </statFactors>
+            </li>
+        </stages>
+        <comps>
+            <li Class="HediffCompProperties_Disappears">
+                <disappearsAfterTicks>30000~30000</disappearsAfterTicks>
+                <showRemainingTime>true</showRemainingTime>
+            </li>
+        </comps>
+    </HediffDef>
+</Defs>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+    <JobDef>
+        <defName>Suplex_Throw</defName>
+        <driverClass>Suplex.JobDriver_Suplex</driverClass>
+        <reportString>suplexing TargetA.</reportString>
+        <casualInterruptible>false</casualInterruptible>
+        <suspendable>false</suspendable>
+        <neverFleeFromEnemies>true</neverFleeFromEnemies>
+        <isCrawlingIfDowned>false</isCrawlingIfDowned>
+    </JobDef>
+</Defs>

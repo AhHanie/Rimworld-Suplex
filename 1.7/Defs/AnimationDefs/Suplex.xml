@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+    <AnimationDef Name="Suplex_Base" Abstract="True">
+        <durationTicks>74</durationTicks>
+        <loopMode>End</loopMode>
+        <startOnRandomTick>false</startOnRandomTick>
+    </AnimationDef>
+    <AnimationDef ParentName="Suplex_Base">
+        <defName>Suplex_Attacker</defName>
+        <keyframeParts>
+            <li>
+                <key>Root</key>
+                <value>
+                    <workerType>Suplex.AnimationWorker_Suplex</workerType>
+                    <rotationMode>TwoD</rotationMode>
+                    <keyframes>
+                        <li><tick>0</tick></li>
+                        <li><tick>11</tick><offset>(0, -0.13, 0.35)</offset><angle>-12</angle></li>
+                        <li><tick>20</tick><offset>(0, 0.05, 0.09)</offset><angle>18</angle></li>
+                        <li><tick>24</tick><offset>(0, 0.12, -0.04)</offset><angle>36</angle></li>
+                        <li><tick>29</tick><offset>(0, 0.01, -0.18)</offset><angle>55</angle></li>
+                        <li><tick>34</tick><offset>(0, -0.17, -0.27)</offset><angle>74</angle></li>
+                        <li><tick>43</tick><offset>(0, -0.09, -0.21)</offset><angle>56</angle></li>
+                        <li><tick>57</tick><offset>(0, -0.04, -0.06)</offset><angle>16</angle></li>
+                        <li><tick>74</tick></li>
+                    </keyframes>
+                </value>
+            </li>
+        </keyframeParts>
+    </AnimationDef>
+    <AnimationDef ParentName="Suplex_Base">
+        <defName>Suplex_Victim</defName>
+        <keyframeParts>
+            <li>
+                <key>Root</key>
+                <value>
+                    <workerType>Suplex.AnimationWorker_Suplex</workerType>
+                    <rotationMode>TwoD</rotationMode>
+                    <keyframes>
+                        <li><tick>0</tick></li>
+                        <li><tick>11</tick><offset>(0, 0.09, 0.24)</offset><angle>-18</angle></li>
+                        <li><tick>20</tick><offset>(0, 0.66, 0.40)</offset><angle>46</angle></li>
+                        <li><tick>24</tick><offset>(0, 1.02, 0.52)</offset><angle>104</angle></li>
+                        <li><tick>29</tick><offset>(0, 0.76, 0.68)</offset><angle>163</angle></li>
+                        <li><tick>31</tick><offset>(0, 0.44, 0.82)</offset><angle>212</angle></li>
+                        <li><tick>34</tick><offset>(0, 0, 1)</offset><angle>270</angle></li>
+                        <li><tick>56</tick><offset>(0, 0, 1)</offset><angle>270</angle></li>
+                        <li><tick>74</tick><offset>(0, 0, 1)</offset><angle>360</angle></li>
+                    </keyframes>
+                </value>
+            </li>
+        </keyframeParts>
+    </AnimationDef>
+</Defs>
